@@ -1,0 +1,23 @@
+{
+  "score_threshold": 0.5,
+  "iou_threshold": 0.5,
+  "totals": {
+    "classification_errors": 10,
+    "localization_errors": 268,
+    "true_positives": 522,
+    "false_positives": 665,
+    "false_negatives": 107
+  },
+  "per_class_classification_errors": {
+    "truck": 9,
+    "person": 1
+  },
+  "per_class_localization_errors": {
+    "person": 205,
+    "chair": 35,
+    "car": 23,
+    "bicycle": 1,
+    "truck": 3,
+    "dog": 1
+  }
+}

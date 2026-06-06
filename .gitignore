@@ -5,7 +5,17 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 
-outputs/
+outputs/**
+
+# Allow light outputs (metrics, plots, tensorboard, logs)
+!outputs/metrics/
+!outputs/metrics/**
+!outputs/plots/
+!outputs/plots/**
+!outputs/tensorboard/
+!outputs/tensorboard/**
+!outputs/*.log
+
 *.pt
 *.pth
 
