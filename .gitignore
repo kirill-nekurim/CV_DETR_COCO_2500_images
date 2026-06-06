@@ -5,15 +5,9 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 
-data/coco/
-data/coco_subset/
 outputs/
 *.pt
 *.pth
-
-# Keep directory structure placeholders
-!outputs/.gitkeep
-!data/.gitkeep
 
 # Local-only notebooks (not for git)
 hw3_detr_server_для_защиты.ipynb
